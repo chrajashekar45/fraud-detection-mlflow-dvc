@@ -20,8 +20,8 @@ jobs:
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          AWS_DEFAULT_REGION: ap-southeast-2
-          AWS_REGION: ap-southeast-2
+          AWS_DEFAULT_REGION: us-east-1
+          AWS_REGION: us-east-1
         with:
           host: ${{ secrets.EC2_HOST }}
           username: ${{ secrets.EC2_USERNAME }}
@@ -46,7 +46,7 @@ jobs:
             dvc pull models/model.pkl
             dvc pull models/pruned_feature_cols.json
 
-            docker-compose -f docker/docker-compose.yml up -d --build
+            docker compose -f docker/docker-compose.yml up -d --build
 
 
             docker ps

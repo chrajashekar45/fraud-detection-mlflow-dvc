@@ -1,4 +1,5 @@
 [core]
     remote = s3remote
 ['remote "s3remote"']
-    url = s3://fraud-detection-mlflow-dvc/dvc-store
+    url = s3://fraud-detection-mlflow-dvc-rajashekar/dvc-store
+    region = us-east-1

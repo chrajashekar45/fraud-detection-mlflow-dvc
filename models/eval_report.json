@@ -19,7 +19,7 @@
     "feat_card1_mean_amt": 300.0,
     "feat_email_domain_risk": 258.0,
     "feat_card1_std_amt": 257.0,
-    "feat_log_amt": 250.0,
+    "feat_log_amt": 251.0,
     "card2": 246.0,
     "log_C1": 243.0,
     "D15": 231.0,
